@@ -1,24 +1,30 @@
 # Hi, I'm Mati 👋
 
-I build software across Android, Kotlin backends and web applications. My public repositories include mobile apps, REST APIs and a job-discovery platform.
+I build software across mobile, backend and web platforms. This profile highlights public projects from this GitHub account, with links to the code and the technologies visible in each repository.
 
-## Selected projects
+## Featured projects
 
-| Project | What it does | Technologies |
+| Project | Overview | Main technologies |
 |---|---|---|
+| [Mati Tech Job](https://github.com/mati-tech/mati-tech-job) | Job-discovery and career-matching platform with a role taxonomy, private application tracker and evidence-backed career profile foundation. | Next.js, TypeScript, FastAPI, Python, Supabase |
+| [Mati-Tech Academy](https://github.com/mati-tech/mati-tech-academy) | Learning platform where teachers create courses, lessons, quizzes and homework, and students follow structured learning paths. | Python, web application, PostgreSQL |
+| [Mati-Tech Text Humanizer](https://github.com/mati-tech/mati-tech-text-humanizer) | Multilingual text-humanization product foundation with a Next.js web app, FastAPI API and Supabase authentication. | Next.js, TypeScript, FastAPI, Python, Supabase |
+| [Nova Market](https://github.com/mati-tech/nova_store) | Grocery storefront and installable PWA with product browsing, guest Click & Collect ordering and an admin dashboard. | Web, PWA, Supabase |
+| [Cognitive Robot Monitor](https://github.com/mati-tech/cognitive_robot_monitor) | Thesis project exploring natural-language robot missions, a client/server architecture, live monitoring and AI-compute offloading. | Flutter, FastAPI, Python, PostgreSQL, WebSockets |
 | [BitCollector](https://github.com/mati-tech/BitCollector) | Native Android app for tracking crypto positions, buy/sell history, average cost and profit/loss. | Kotlin, Android, Room, Retrofit |
-| [BitCollectorServer](https://github.com/mati-tech/BitCollectorServer) | REST API for BitCollector accounts, positions and trade details. | Kotlin, Ktor, PostgreSQL, Exposed, JWT |
+| [BitCollectorServer](https://github.com/mati-tech/BitCollectorServer) | Ktor REST API for BitCollector accounts, positions and trade details. | Kotlin, Ktor, PostgreSQL, Exposed, JWT |
 | [Storely Ktor Server](https://github.com/mati-tech/storely_ktor_server) | Backend for an Android shopping app, with product, basket, favourites, order and payment resources. | Kotlin, Ktor, PostgreSQL, Exposed |
-| [Mati Tech Job](https://github.com/mati-tech/mati-tech-job) | Job-discovery and career-matching platform with a Next.js frontend, FastAPI service and Supabase. | TypeScript, Next.js, Python, FastAPI, PostgreSQL |
+| [Anjoman DB](https://github.com/mati-tech/database_daneshjoyan_moscow) | Offline-first Windows desktop application for student records, multilingual names, photo management and local backups. | Flutter, Dart, SQLite/Drift |
+| [Mati-Tech Studio](https://github.com/mati-tech/mati-tech-studio) | Bilingual static website with a small prerendering toolchain for search and link previews. | JavaScript, HTML, CSS, Node.js |
 
-## Areas I work with
+## Areas of interest
 
-- Android development with Kotlin
-- REST API development with Ktor
-- Relational data modelling and PostgreSQL
-- Web applications with TypeScript and React
-- Testing, CI and application architecture
+- Android and cross-platform application development
+- Kotlin backend services and REST APIs
+- Python APIs and full-stack web applications
+- PostgreSQL, relational data modelling and persistence
+- Application architecture, testing and CI workflows
 
-## Find me on GitHub
+## Explore
 
-Explore the repositories in this account: [github.com/mati-tech](https://github.com/mati-tech).
+Browse the [public repositories](https://github.com/mati-tech?tab=repositories) for smaller experiments, learning exercises and additional work.
