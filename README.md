@@ -6,7 +6,7 @@ I build software across mobile, backend and web platforms. This profile highligh
 
 | Project | Overview | Main technologies |
 |---|---|---|
-| [Mati Tech Job](https://github.com/mati-tech/mati-tech-job) | Job-discovery and career-matching platform with a role taxonomy, private application tracker and evidence-backed career profile foundation. | Next.js, TypeScript, FastAPI, Python, Supabase |
+| [Mati Tech Job](https://github.com/mati-tech/mati-tech-job) | Career-focused job-discovery platform with a role taxonomy, private application tracker and explainable role matching. | Next.js, TypeScript, FastAPI, Python, Supabase |
 | [Mati-Tech Academy](https://github.com/mati-tech/mati-tech-academy) | Learning platform where teachers create courses, lessons, quizzes and homework, and students follow structured learning paths. | Python, web application, PostgreSQL |
 | [Mati-Tech Text Humanizer](https://github.com/mati-tech/mati-tech-text-humanizer) | Multilingual text-humanization product foundation with a Next.js web app, FastAPI API and Supabase authentication. | Next.js, TypeScript, FastAPI, Python, Supabase |
 | [Nova Market](https://github.com/mati-tech/nova_store) | Grocery storefront and installable PWA with product browsing, guest Click & Collect ordering and an admin dashboard. | Web, PWA, Supabase |
